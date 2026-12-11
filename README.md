@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Preethi 👋</h1>
-<h3 align="center">Data Analyst · Power BI Developer · SQL · ITSM Analytics</h3>
+<h3 align="center">Data Analyst · Power BI Developer · SQL · Python ITSM Analytics</h3>
 
 <p align="center">
   Turning operational data into clear dashboards and decisions, with 5+ years of hands-on IT service management experience behind every question I ask.
@@ -18,13 +18,27 @@
 
 ## 👩‍💻 About Me
 
-I'm a data analyst based in **Dallas–Fort Worth, TX**, moving into Business Intelligence after more than five years in IT service management, application support and incident management, including work in the insurance domain.
+I have always liked finding the story inside the data. Why did tickets spike last week? Why does the same incident keep coming back? What should we change? For me, good analysis moves from "what happened?" to "why did it happen?" to "what do we do next?" Numbers matter when they help someone make a better decision.
 
-That background shapes how I analyze data: I've lived inside the processes the numbers describe, from SLA targets and ticket queues to escalations, so I know which questions matter to the people who run them.
+ 
+
+I spent 5+ years in ITSM, application support and incident management, much of it in the insurance domain. A lot of that time, I was the one pulling the data together. I wrote SQL reports, built KPI trackers in Excel and created dashboards so managers could see what was happening and act faster. Over time I realized that was the part of my job I enjoyed most. 
+
+After relocating to the USA, I took a planned career break. I used that time to rethink my direction, and I came back focused and completed the Data Analytics program at Per Scholas, where I built hands-on skills in Power BI (Power Query, DAX, data modeling, visualization), SQL, Python and advanced Excel. I also earned my Microsoft Power BI Data Analyst (PL-300) certification. 
+
+Right now I am using these skills on a real project. I am building a financial dashboard for a nonprofit organization and using AI-assisted data analytics to clean, analyze and present their financial data. The goal is to give their team a clear dashboard they can use for fundraising and donors. 
+
+My background is a mix of two things. I understand operations from the inside: SLAs, escalations, and what a P1 incident feels like at 2 a.m. Now I also have the BI skills to turn that operational data into insight.
+
+## 🛠️ What I Work On
+
+- Power BI dashboards and reports - From analyzing and cleaning the data, building data model to the final visualization
+- SQL queries to pull and analyze data, Using Pandas, NumPy to clean the data
+- Root-cause analysis to find the pattern behind recurring problems
+- KPI and SLA reporting that leaders actually use
+- Cleaning and validating data so people can trust the numbers 
 
 I'm **Microsoft Certified: Power BI Data Analyst (PL-300)**, and I enjoy learning new technologies. Right now I'm focused on building end-to-end analytics projects: raw data → SQL → data model → dashboard → recommendation.
-
----
 
 ## 📊 Featured Projects
 
@@ -35,13 +49,7 @@ I'm **Microsoft Certified: Power BI Data Analyst (PL-300)**, and I enjoy learnin
 
 ---
 
-## 🛠️ What I Work On
 
-- Interactive Power BI dashboards and KPI reporting
-- Data cleaning and transformation in SQL and Power Query
-- Data modeling (star schema) and DAX measures
-- SLA, incident and service desk performance analytics
-- Turning findings into clear, actionable recommendations
 
 ---
 
