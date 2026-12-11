@@ -30,7 +30,7 @@ I'm **Microsoft Certified: Power BI Data Analyst (PL-300)**, and I enjoy learnin
 
 | Project | What it shows | Tools |
 | --- | --- | --- |
-| **IT Incident Management: What Really Causes SLA Misses?** _(repo coming soon)_ | Cleaned a 141K-row ServiceNow event log into 24,918 incidents. Found that tickets reassigned 3+ times met SLA only 25% of the time, vs 78% for tickets that stayed with one team. | MySQL · Power BI · DAX |
+| **IT Incident Management: What Really Causes SLA Misses?** _(repo coming soon)_ | Cleaned a 141K-row ServiceNow event log into 24,918 incidents opened between February 2016 and February 2017. Found that tickets reassigned 3+ times met SLA only 25% of the time, vs 78% for tickets that stayed with one team. | MySQL · Power BI · DAX |
 | **Nonprofit Financial Dashboard** _(Riipen internship)_ | Built a financial dashboard and annual report visuals for a nonprofit, comparing income and expenses across 20+ years of data. | SQL · Python · Power BI |
 
 ---
