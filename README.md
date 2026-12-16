@@ -18,11 +18,11 @@
 
 ## 👩‍💻 About Me
 
-I'm a data analyst based in **Dallas–Fort Worth, TX**, moving into Business Intelligence after more than five years in IT service management, application support and incident management, including work in the insurance domain.
+I am a data analyst based in **Dallas, TX**, transitioned into Business Intelligence after more than five years in IT service management, application support and incident management, including work in the insurance domain.
 
-That background shapes how I analyze data: I've lived inside the processes the numbers describe, from SLA targets and ticket queues to escalations, so I know which questions matter to the people who run them.
+That background shapes how I analyze data. I have lived inside the processes the numbers describe, from SLA targets and ticket queues to escalations, so I know which questions matter to the people who run them.
 
-I'm **Microsoft Certified: Power BI Data Analyst (PL-300)**, and I enjoy learning new technologies. Right now I'm focused on building end-to-end analytics projects: raw data → SQL → data model → dashboard → recommendation.
+I am **Microsoft Certified: Power BI Data Analyst (PL-300)**, and I enjoy learning new technologies. Right now I am focused on building end-to-end analytics projects translating raw data → SQL → data model → dashboard → recommendation.
 
 ---
 
@@ -69,6 +69,7 @@ I'm **Microsoft Certified: Power BI Data Analyst (PL-300)**, and I enjoy learnin
 
 - **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**
 - Data Analytics program, **Per Scholas** (2026)
+- **Google AI Professional Certificate**
 
 ---
 
@@ -82,7 +83,7 @@ I'm **Microsoft Certified: Power BI Data Analyst (PL-300)**, and I enjoy learnin
 
 ## 🤝 Let's Connect
 
-I'm open to **Power BI Developer, BI Analyst and Data Analyst** roles in Dallas–Fort Worth or remote, especially in healthcare, insurance and IT operations.
+I am open to **Power BI Developer, BI Analyst and Data Analyst** roles in Dallas–Fort Worth or remote, especially in healthcare, insurance and IT operations.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/preethi-thulasiraman/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
